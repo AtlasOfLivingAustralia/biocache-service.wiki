@@ -1,6 +1,42 @@
 Welcome to the biocache-service wiki!
 
-config files:
- - [config/biocache-config.properties](config/biocache-config.properties "Biocache Config")
- - [config/facets.json](config/facets.json "Facets")
- - [config/subgroups.json](config/subgroups.json "subgroups")
+# 1 Developer Local DEV Setup
+## 1.1 Installation 
+**Java JDK (and JRE)**
+
+Java 1.8 is required, it can be downloaded from https://www.oracle.com/java/technologies/javase-downloads.html. 
+
+**Tomcat 8.5 or 9**
+
+Tomcat 8.5 or 9 is required, Tomcat 8 download site is https://tomcat.apache.org/download-90.cgi
+
+**Source code from Git repository**
+
+Clone biocache-service from GitHub https://github.com/AtlasOfLivingAustralia/biocache-service to your local project folder.
+
+**IntelliJ project**
+
+- Create an IntelliJ project from existing source (File → New → Project from existing sources), select biocache-service sub folder from your project directory,
+  - Select "Import project from external Maven model"
+
+
+## 1.2 Run applications
+
+Run biocache-service in IntelliJ
+1. Create a new Run/Debug configuration, refer the following screens shots for settings:
+![](images/Intelij-tomcat9-server.png)
+![](images/Intelij-tomcat9-server.png)
+
+Notes:
+ - VM values -Dorg.apache.tomcat.util.buf.UDecoder.ALLOW_BACKSLASH=true -Xmx3G
+ - You may need to build "biocache-service.war exploded" artifact before selecting it
+
+2. Make sure you have a copy of the config file in the /data/biocache/config directory on your computer
+ - [biocache-config.properties](config/biocache-config.properties "Biocache Config")
+ - [facets.json](config/facets.json "Facets")
+ - [subgroups.json](config/subgroups.json "subgroups")
+
+3. Tunnel to access remote Cassandra and Solr before starting the local instance of Tomcat:
+ - `ssh aws-cass-cluster-1b.ala.org.au -L 9042:localhost:9042`
+ - `ssh aws-sc3b.ala.org.au2 -L 8983:localhost:8983`
+ - change local ports if needed
