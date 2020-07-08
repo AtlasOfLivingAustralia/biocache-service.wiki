@@ -38,5 +38,5 @@ Notes:
 
 3. Tunnel to access remote Cassandra and Solr before starting the local instance of Tomcat:
  - `ssh aws-cass-cluster-1b.ala.org.au -L 9042:localhost:9042`
- - `ssh aws-sc3b.ala.org.au2 -L 8983:localhost:8983`
+ - `ssh aws-sc3b.ala.org.au -L 8983:localhost:8983`
  - change local ports if needed
