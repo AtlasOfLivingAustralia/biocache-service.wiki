@@ -32,7 +32,7 @@ Notes:
  - You may need to build "biocache-service.war exploded" artifact before selecting it
 
 2. Make sure you have a copy of the config file in the /data/biocache/config directory on your computer
- - [biocache-config.properties](config/biocache-config.properties "Biocache Config")
+ - biocache-config.properties
  - [facets.json](config/facets.json "Facets")
  - [subgroups.json](config/subgroups.json "subgroups")
 
