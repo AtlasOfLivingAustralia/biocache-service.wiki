@@ -36,7 +36,7 @@ Notes:
  - [facets.json](config/facets.json "Facets")
  - [subgroups.json](config/subgroups.json "subgroups")
 
-3. Tunnel to access remote Cassandra and Solr before starting the local instance of Tomcat:
- - `ssh aws-cass-cluster-1b.ala.org.au -L 9042:localhost:9042`
- - `ssh aws-sc3b.ala.org.au -L 8983:localhost:8983`
+3. Tunnel to access remote test Cassandra and Solr before starting the local instance of Tomcat:
+ - `ssh nci3-cassandra-1.ala -L 9042:localhost:9042`
+ - `ssh nci3-solr-3.ala -L 8983:localhost:8983`
  - change local ports if needed
