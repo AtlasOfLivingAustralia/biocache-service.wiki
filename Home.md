@@ -36,7 +36,7 @@ Notes:
  - [facets.json](config/facets.json "Facets")
  - [subgroups.json](config/subgroups.json "subgroups")
 
-3. Tunnel to access remote test Cassandra and Solr before starting the local instance of Tomcat:
+3. Tunnel to access remote test Cassandra and Solr before starting the local instance of Tomcat.  For example, Atlas of Living Australia internal test servers:
  - `ssh nci3-cassandra-1.ala -L 9042:localhost:9042`
  - `ssh nci3-solr-3.ala -L 8983:localhost:8983`
  - change local ports if needed
