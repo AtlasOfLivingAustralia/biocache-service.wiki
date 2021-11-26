@@ -25,7 +25,7 @@ Clone biocache-service from GitHub https://github.com/AtlasOfLivingAustralia/bio
 Run biocache-service in IntelliJ
 1. Create a new Run/Debug configuration, refer the following screens shots for settings:
 ![](images/Intelij-tomcat9-server.png)
-![](images/Intelij-tomcat9-server.png)
+![](images/Intelij-tomcat9-server-deployment.png)
 
 Notes:
  - VM values -Dorg.apache.tomcat.util.buf.UDecoder.ALLOW_BACKSLASH=true -Xmx3G
