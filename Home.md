@@ -40,3 +40,5 @@ Notes:
  - `ssh nci3-cassandra-1.ala -L 9042:localhost:9042`
  - `ssh nci3-solr-3.ala -L 8983:localhost:8983`
  - change local ports if needed
+
+More info about [tunnelling here](https://github.com/AtlasOfLivingAustralia/biocache-service/tree/develop/scripts#access-to-solr-cluster-from-local-dev-environment).
